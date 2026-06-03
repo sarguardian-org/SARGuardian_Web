@@ -1,0 +1,304 @@
+If your goal is:
+
+> "I want the website to look like a $10M aerospace startup, not a student project, not a typical AI-generated website, and I want AI to build 80-90% of it."
+
+Then I would actually use:
+
+### Phase 1
+
+Claude Code
+
+### Phase 2
+
+Cursor or Replit
+
+### Phase 3
+
+Claude Code again for polishing
+
+---
+
+# Why Claude Code?
+
+Your SARGuardian deck is not a normal SaaS.
+
+It is:
+
+* Satellite intelligence
+* Disaster prediction
+* Earth observation
+* Aerospace
+* Risk intelligence
+
+Claude is currently much better at:
+
+* visual hierarchy
+* storytelling
+* premium UI
+* architecture decisions
+* enterprise design language
+
+than most coding agents.
+
+---
+
+# How I Would Build SARGuardian
+
+Not:
+
+```txt
+PDF → website
+```
+
+Instead:
+
+```txt
+PDF
+ ↓
+Website Narrative
+ ↓
+Design System
+ ↓
+Section Wireframes
+ ↓
+Component System
+ ↓
+Website
+```
+
+Your PDF already contains the narrative. 
+
+---
+
+# The Most Important Thing
+
+Do NOT tell Claude:
+
+```txt
+Build website from PDF.
+```
+
+That gives average results.
+
+Instead:
+
+Tell Claude:
+
+```txt
+Act as:
+
+- Creative Director
+- UX Architect
+- Senior Product Designer
+- Frontend Engineer
+
+You are designing the public launch website
+for SARGuardian.
+
+The goal is to create the feeling of:
+
+- NASA
+- Palantir
+- Anduril
+- SpaceX
+- ESA Mission Control
+
+NOT:
+
+- generic AI startup
+- crypto website
+- web3 landing page
+- neon cyberpunk
+- SaaS template
+```
+
+Huge difference.
+
+---
+
+# First Claude Prompt
+
+Before writing any code:
+
+Paste this.
+
+```text
+I am building the public launch website for SARGuardian.
+
+SARGuardian is an AI-powered multi-hazard Earth intelligence platform.
+
+It combines:
+
+- Sentinel-1 SAR
+- InSAR
+- Sentinel-2
+- DEM terrain data
+- Weather systems
+- Multi-sensor fusion
+- Explainable AI
+
+to predict:
+
+- landslides
+- glacier collapse
+- floods
+- wildfires
+
+before disaster occurs.
+
+The website should feel like:
+
+- SpaceX
+- Palantir
+- Anduril
+- Mission Control
+- Aerospace Intelligence
+
+The website should NOT feel like:
+
+- generic AI startup
+- crypto
+- web3
+- SaaS template
+- AI generated design
+
+No stock photos.
+
+No illustrations.
+
+No generic icons.
+
+Text-first.
+
+Data-first.
+
+Elegant.
+
+Serious.
+
+Premium.
+
+Authoritative.
+
+Generate:
+
+1. Full information architecture
+2. Storytelling structure
+3. User journey
+4. Visual language
+5. Typography system
+6. Animation strategy
+7. Component system
+8. Design system
+9. Landing page wireframe
+10. Section-by-section breakdown
+
+Do not generate code yet.
+Think like a world-class creative director.
+```
+
+---
+
+# Then Ask Claude This
+
+```text
+Now redesign my entire slide deck into a modern website narrative.
+
+My current presentation contains 20 slides.
+
+Do NOT map slides directly to sections.
+
+Merge slides where appropriate.
+
+Reduce cognitive load.
+
+Create the strongest possible story.
+
+For each section provide:
+
+- section purpose
+- headline
+- subheadline
+- content blocks
+- animations
+- transition into next section
+
+Optimize for investors, technical reviewers, researchers, government stakeholders and emergency management organizations.
+```
+
+This is where Claude becomes extremely useful.
+
+---
+
+# What I Would Turn Into "Crucial Slides"
+
+From your PDF, these are the most powerful concepts:
+
+### Hero
+
+"From Space, Before Disaster Strikes"
+
+This is excellent already. 
+
+---
+
+### Problem
+
+Current systems react too late.
+
+Slides 2 + 3 combined.  
+
+---
+
+### Solution
+
+Orbit → Intelligence → Action
+
+Slide 4. 
+
+---
+
+### Multi-Hazard Monitoring
+
+Landslides
+
+Glaciers
+
+Floods
+
+Wildfires
+
+Slide 5. 
+
+---
+
+### Why Different
+
+Traditional vs SARGuardian
+
+Slide 6. 
+
+---
+
+### AI Intelligence
+
+Slides 7 + 8.  
+
+---
+
+### Technology Stack
+
+Slides 9–12 merged.    
+
+---
+
+### Alert Engine
+
+Slide 13. 
+
+---
+
+### Architecture
+
+Slides 15 + 16 combined.  
+
