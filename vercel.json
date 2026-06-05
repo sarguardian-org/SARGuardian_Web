@@ -1,0 +1,9 @@
+{
+  "buildCommand": "pnpm --filter @workspace/sarguardian run build",
+  "outputDirectory": "artifacts/sarguardian/dist/public",
+  "installCommand": "pnpm install",
+  "framework": null,
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
