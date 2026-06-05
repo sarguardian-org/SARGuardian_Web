@@ -1,0 +1,99 @@
+You are acting as a senior React, Vite, and DevOps engineer.
+
+Your goal is to make this repository production-ready for public GitHub publication and Vercel deployment.
+
+Perform ALL required work, not just dependency cleanup.
+
+Requirements:
+
+1. Code Quality
+
+* Remove unused dependencies.
+* Remove dead code.
+* Remove unused components, hooks, utilities, and assets.
+* Remove Replit-specific code if not required.
+* Fix TypeScript warnings and errors.
+* Fix ESLint issues if present.
+
+2. Production Build Validation
+
+* Run npm install.
+* Run npm run build.
+* Fix every build error.
+* Repeat until build succeeds.
+* Show final build output.
+
+3. Vercel Readiness
+
+* Create the correct vercel.json.
+* Verify Vite configuration works on Vercel.
+* Remove anything incompatible with Vercel.
+* Confirm deployment settings:
+
+  * Framework
+  * Root directory
+  * Build command
+  * Output directory
+  * Install command
+
+4. GitHub Readiness
+
+* Create a professional .gitignore.
+* Remove temporary files.
+* Remove machine-specific files.
+* Remove generated build artifacts.
+* Ensure repository structure is clean.
+
+5. Documentation
+
+* Create a professional README.md.
+
+README must include:
+
+* Project title: SARGuardian
+* Mission statement
+* Features
+* Technology stack
+* Local development instructions
+* Build instructions
+* Deployment instructions
+* Repository structure
+* Future roadmap
+
+6. SEO & Metadata
+
+* Audit index.html.
+* Add title.
+* Add description.
+* Add Open Graph tags.
+* Add Twitter/X metadata.
+* Ensure branding is SARGuardian.
+
+7. Performance
+
+* Analyze bundle size.
+* Reduce unnecessary JavaScript.
+* Optimize assets.
+* Report final bundle sizes.
+
+8. Deliverables
+
+Generate:
+
+A. Cleaned repository
+B. Final README.md
+C. Final .gitignore
+D. Final vercel.json
+E. Production deployment report
+
+The deployment report must contain:
+
+* Build status
+* Dependency count before/after
+* Bundle sizes
+* Vercel configuration
+* GitHub readiness score
+* Production readiness score
+* Remaining issues (if any)
+
+Do not stop after cleanup. Continue until the repository is ready for GitHub and Vercel deployment.
